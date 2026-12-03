@@ -20,7 +20,7 @@ export const Route = createFileRoute("/")({
 });
 
 type ModalKind = "login" | "register" | "forgot" | "topup" | "withdraw" | "history" | "leaderboard" | "terms" | "privacy" | "responsible" | "support" | null;
-const TOPUP_ADDRESS = "DPzKJPjWWjLgd5EvuRev4qtvsMPT3ei3shdwyDSJDB1T";
+const TOPUP_ADDRESS = "8ghbFdSzMWNR5iDryqVY1DLj5DmiPiQx3vUp51mbRiMH";
 const samplePlayers = [
   { name: "coinrunner", initials: "CR" },
   { name: "orb_hunter", initials: "OH" },

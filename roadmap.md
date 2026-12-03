@@ -2,7 +2,7 @@
 - [x] Show a virtual wallet and a clearly illustrative player lineup without invented match results.
 - [x] Add account-preview dialogs and footer links; remove the How to Play section and navigation.
 - [x] Show available-player status without inventing a count.
-- [x] Display zero-dollar preview balances and reveal the supplied Solana address after a three-second loading state, with a clear warning that transfers cannot be credited.
+- [x] Display zero-dollar preview balances and reveal the newly supplied Solana address after a three-second loading state, with a clear warning that transfers cannot be credited.
 - [x] Add subtle arena movement without distracting from the landing page or moving controls.
 - [x] Keep the arena presentation polished without suggesting unavailable counts or matches are live.
 - [x] Replace the wallet note “Virtual balance · No cash value” with “Balance”.
